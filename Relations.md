@@ -22,7 +22,7 @@ print($car->engine);
 
 ```
 
-# one-to-many
+## one-to-many
 To save two tables with one-to-many relation just pass multiple children models to parent model with key as "selfChildList"
 `$parent->selfChildList = [$child_one,$child_two]` Arca will save all records for you and create a one-to-many relation amongst them, to do this Arca adds a key `parent_id` to the child table
 
