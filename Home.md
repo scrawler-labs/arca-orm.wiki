@@ -28,3 +28,14 @@ composer require scrawler/arca
 ```
 
 ## Next Steps
+- [Database and Drivers](https://github.com/scrawler-labs/arca-orm/wiki/1.-Database-and-Drivers)
+- [Models and Collection](https://github.com/scrawler-labs/arca-orm/wiki/2.-Models-and-Collection)
+- [CRUD](https://github.com/scrawler-labs/arca-orm/wiki/3.-CRUD)
+- [Finding (Query)](https://github.com/scrawler-labs/arca-orm/wiki/4.-Finding-(Query))
+- [Relations](https://github.com/scrawler-labs/arca-orm/wiki/5.-Relations)
+
+## Reaching out 
+- If you are stuck or having trouble in documentation fell free to open a issue [here](https://github.com/scrawler-labs/arca-orm/issues)
+- You can send me a mail at itspranjalpandey@gmail.com and I would try to reply to you query
+- You can send me tweet at @_itspranjalpandey_ on twitter
+- If you would like to spread the word please do use #arcaorm #scrawler
