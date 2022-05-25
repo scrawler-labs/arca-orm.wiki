@@ -1,4 +1,0 @@
-- If Something is missing in the documentation or you are having trouble in any feature feel free to raise an [issue](https://github.com/scrawler-labs/arca-orm/issues). 
-- Fell free to spread the work on twitter or other social media using #arcaORM #scrawler 
-- You can tweet me at @_pranjalpandey_
-- Or send me a mail at itspranjalpandey@gmail.com and I would try to get back to your query
