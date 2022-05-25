@@ -1,7 +1,7 @@
 ## Requirements
 - PHP 8.1 or greater
 - PHP PDO or other supported database adapter
-- Mysql, MariaDB, Sqlite or any other supported database. check the list [here](https://www.doctrine-project.org/projects/doctrine-dbal/en/latest/reference/platforms.html#platforms) 
+- Mysql, MariaDB, Sqlite or any other supported database. check the list [here](https://github.com/scrawler-labs/arca-orm/wiki/1.-Database-and-Drivers) 
 
 
 ## Installation
