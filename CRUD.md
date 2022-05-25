@@ -23,6 +23,10 @@ $id = 1;
 $user = $db->get('user',$id);
 print($user);
 
+//Read single column of record
+print($user->name);
+print($user->age);
+
 //convert /Scrawler/Arca/Model to array
 $user->toArray();
 
