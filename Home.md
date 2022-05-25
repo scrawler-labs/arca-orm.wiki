@@ -1,5 +1,3 @@
-# ARCA ORM
-
 ## Requirements
 - PHP 8.1 or greater
 - PHP PDO or other supported database adapter
