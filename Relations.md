@@ -49,6 +49,40 @@ foreach($foods as $food){
 print($food);
 }
 
- 
+// You can even retrieve parent table from child table;
+$food = $db->get('food',1);
+print($food->restaurant);  
+
+```
+
+## many-to-one
+This works just as inverse on one-to-many, to create a many-to-one relation just store the parent key to all child models `$child->parent = $parent`
+
+```php
+
+$shop= $db->create('shop');
+$shop->name = 'Toy Shop';
+$shop->save();
+
+//Important : parent needs to be saved first before being refrenced in child
+$car= $db->create('toy');
+$car->name = 'RC Car';
+$car->price = 320;
+$car->shop = $shop;
+$car->save();
+
+$barbie = $db->create('toy');
+$barbie->name = 'Barbie';
+$barbie->price = 550;
+$barbie->shop = $shop;
+$barbie->save();
+
+
+// Retrieving parent from child
+$toy = $db->get('toy',1);
+print($toy->shop);
+
+//retriving column of parent
+print($toy->shop->name);  
 
 ```
