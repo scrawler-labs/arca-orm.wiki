@@ -41,4 +41,4 @@ composer require scrawler/arca
 - You can send me tweet at @_itspranjalpandey_ on twitter
 - If you would like to spread the word please do use #arcaorm #scrawler
 
-<div align="right"><h4><a href="https://github.com/scrawler-labs/arca-orm/wiki/1.-Database-and-Drivers">Next: Database & Drivers > </a></h4></div>
+<div align="right"><a href="https://github.com/scrawler-labs/arca-orm/wiki/1.-Database-and-Drivers">Next: Database & Drivers > </a></div>
