@@ -26,6 +26,13 @@ composer require scrawler/arca
 
     $db =  new \Scrawler\Arca\Database($connectionParams);
 ```
+## ID and UUID
+using uuid instead of id is a good idea but it may come with some performance issues, uuid even takes up more space than auto increment id. For your usecase if you want to use uuid as primary key instead on auto increment id just do the following 
+
+```php
+$db->useUUID();
+```
+once you have switched to UUID don't switch back to using id as it will cause lot of unwanted issues.
 
 ## Next Steps
 - [Database and Drivers](https://github.com/scrawler-labs/arca-orm/wiki/1.-Database-and-Drivers)
