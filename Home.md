@@ -1,3 +1,6 @@
+## Notice
+Documentation have been moved to [http://component.scrawlerlabs.com/Arca/](http://component.scrawlerlabs.com/Arca/)
+
 ## Requirements
 - PHP 8.1 or greater
 - PHP PDO or other supported database adapter
